@@ -1,0 +1,7 @@
+.d-flex {
+  display: flex;
+}
+.left-aside, .content-side, .right-aside { min-height: 50vh; }
+.left-aside { width: 200px; background: #d32f2f; }
+.content-side { flex-grow: 1; background: #388e3c; }
+.right-aside { width: 350px; background: #1976d2; }

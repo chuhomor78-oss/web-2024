@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Веб-программирование · Зайцев Д. Д.</title>
+<style>
+:root{--ink:#192e2a;--line:#d9ddd3}
+*{box-sizing:border-box}
+body{max-width:956px;padding:0 20px;margin:auto;background:#f8f8f1;color:var(--ink);font:16px/1.45 Arial,sans-serif}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:24px 0;flex-wrap:wrap}
+header b{font-size:22px}header b span{color:#dc502f}footer{color:#52645e;font-size:14px}
+</style>
+<style>
+header {border-bottom:1px solid var(--line)}
+h1 {font-size:clamp(28px,6vw,52px);margin:38px 0 24px}
+details {margin:9px 0;border-radius:14px;background:white;border:1px solid var(--line)}
+summary {cursor:pointer;font-weight:bold;padding:20px;list-style:none;display:flex;align-items:center;gap:14px}
+summary::after {content:"+";font-size:22px}
+details[open] summary::after {content:"−"}
+summary span {margin-left:auto;color:#536258;font-size:13px;font-weight:400}
+summary b {color:#356655}
+article {padding:0 20px 15px}
+article a {display:block;padding:10px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+article a:hover {text-decoration:underline}
+section h2 {margin-top:8px}
+@media(max-width:500px){summary{font-size:15px;gap:8px;padding:13px}summary span{display:none}summary::after{margin-left:auto}}
+</style></head>
+<body><header><b>Практикум<span>✳</span></b><small>Зайцев Д. Д. · БИС221з</small></header>
+<main><h1>Веб-программирование</h1>
+
+<p>9 работ · 90 упражнений</p>
+<p>Раскройте раздел. В работах №1–4 откроются страницы, в №6–10 — исходный код JavaScript.</p>
+<details><summary><b>01</b>Основы HTML и CSS<span>4 упр.</span></summary><article>
+<a href="01-html/solutions/1-semantic-html.html">1. Семантический HTML</a>
+<a href="01-html/solutions/2-page-structure.html">2. Базовая структура HTML-документа</a>
+<a href="01-html/solutions/3-css-intro.html">3. Основы CSS</a>
+<a href="01-html/solutions/4-css-cascade.html">4. Каскадность в CSS</a>
+</article></details>
+<details><summary><b>02</b>Вёрстка контента<span>11 упр.</span></summary><article>
+<a href="02-content/solutions/1-text.html">1. Стили текста</a>
+<a href="02-content/solutions/2-fonts.html">2. Шрифты и работа с ними</a>
+<a href="02-content/solutions/3-list.html">3. Списки</a>
+<a href="02-content/solutions/4-columns.html">4. Колонки</a>
+<a href="02-content/solutions/5-units.html">5. Единицы измерения</a>
+<a href="02-content/solutions/6-media.html">6. Медиаэлементы</a>
+<a href="02-content/solutions/7-table.html">7. Таблицы</a>
+<a href="02-content/solutions/8-forms.html">8. Формы</a>
+<a href="02-content/solutions/9-selectors.html">9. Селекторы</a>
+<a href="02-content/solutions/10-pseudoclasses.html">10. Псевдоклассы</a>
+<a href="02-content/solutions/11-overflow.html">11. Переполнение</a>
+</article></details>
+<details><summary><b>03</b>Позиционирование<span>6 упр.</span></summary><article>
+<a href="03-position/solutions/1-relative.html">1. Относительное позиционирование</a>
+<a href="03-position/solutions/2-absolute.html">2. Абсолютное позиционирование</a>
+<a href="03-position/solutions/3-relative-and-absolute.html">3. Относительное и абсолютное позиционирование</a>
+<a href="03-position/solutions/4-fixed.html">4. Фиксированное позиционирование</a>
+<a href="03-position/solutions/5-float.html">5. Плавающие элементы</a>
+<a href="03-position/solutions/6-z-index.html">6. Наложение элементов</a>
+</article></details>
+<details><summary><b>04</b>Flexbox<span>7 упр.</span></summary><article>
+<a href="04-flex/solutions/1-container.html">1. Флекс-контейнер</a>
+<a href="04-flex/solutions/2-wrap.html">2. Перенос элементов в контейнере</a>
+<a href="04-flex/solutions/3-justify-content.html">3. Выравнивание элементов по главной оси</a>
+<a href="04-flex/solutions/4-align-items.html">4. Выравнивание элементов по поперечной оси</a>
+<a href="04-flex/solutions/5-flex-grow.html">5. Свойства Flex-элементов. Гибкость. Flex-grow</a>
+<a href="04-flex/solutions/6-items-flexible.html">6. Свойства Flex-элементов. Гибкость</a>
+<a href="04-flex/solutions/7-items-position.html">7. Свойства Flex-элементов. Расположение</a>
+</article></details>
+<details><summary><b>06</b>Массивы<span>18 упр.</span></summary><article>
+<a href="06-arrays/solutions/1-syntax.js">1. Cинтаксис</a>
+<a href="06-arrays/solutions/2-modification.js">2. Модификация</a>
+<a href="06-arrays/solutions/3-isset.js">3. Проверка существования значения</a>
+<a href="06-arrays/solutions/4-for.js">4. Цикл for</a>
+<a href="06-arrays/solutions/5-references.js">5. Ссылки</a>
+<a href="06-arrays/solutions/6-aggregation.js">6. Агрегация</a>
+<a href="06-arrays/solutions/7-for-of.js">7. Цикл for...of</a>
+<a href="06-arrays/solutions/8-removing.js">8. Удаление элементов массива</a>
+<a href="06-arrays/solutions/9-control-statements.js">9. Управляющие инструкции</a>
+<a href="06-arrays/solutions/10-nested-arrays.js">10. Вложенные массивы</a>
+<a href="06-arrays/solutions/11-build-strings.js">11. Генерация строки в цикле</a>
+<a href="06-arrays/solutions/12-strings.js">12. Обработка строк через преобразование в массив</a>
+<a href="06-arrays/solutions/13-nested-loops.js">13. Вложенные циклы</a>
+<a href="06-arrays/solutions/14-set.js">14. Теория Множеств</a>
+<a href="06-arrays/solutions/15-sorting.js">15. Сортировка массивов</a>
+<a href="06-arrays/solutions/16-destructuring.js">16. Деструктуризация</a>
+<a href="06-arrays/solutions/17-rest-operator.js">17. Rest и деструктуризация</a>
+<a href="06-arrays/solutions/18-spread-operator.js">18. Spread и создание новых массивов</a>
+</article></details>
+<details><summary><b>07</b>Объекты<span>12 упр.</span></summary><article>
+<a href="07-objects/solutions/1-syntax.js">1. Cинтаксис</a>
+<a href="07-objects/solutions/2-modifications.js">2. Модификация</a>
+<a href="07-objects/solutions/3-references.js">3. Ссылки</a>
+<a href="07-objects/solutions/4-using.js">4. Объекты в действии</a>
+<a href="07-objects/solutions/5-property-existence.js">5. Проверка существования свойства</a>
+<a href="07-objects/solutions/6-for-of.js">6. Обход свойств объекта</a>
+<a href="07-objects/solutions/7-nested-objects.js">7. Вложенные объекты</a>
+<a href="07-objects/solutions/8-merging.js">8. Слияние</a>
+<a href="07-objects/solutions/9-cloning.js">9. Клонирование</a>
+<a href="07-objects/solutions/10-spread-operator.js">10. spread и создание новых объектов</a>
+<a href="07-objects/solutions/11-destructuring.js">11. Деструктуризация</a>
+<a href="07-objects/solutions/12-hash-table.js">12. Хеш-таблицы</a>
+</article></details>
+<details><summary><b>08</b>Функции<span>11 упр.</span></summary><article>
+<a href="08-functions/solutions/1-pure-functions.js">1. Чистые функции</a>
+<a href="08-functions/solutions/2-rest-opertator.js">2. Оператор Rest</a>
+<a href="08-functions/solutions/3-spread-operator.js">3. Оператор Spread</a>
+<a href="08-functions/solutions/4-first-class-citizen.js">4. Объекты первого класса</a>
+<a href="08-functions/solutions/5-high-order-functions.js">5. Функции высшего порядка</a>
+<a href="08-functions/solutions/6-map.js">6. Отображение (map)</a>
+<a href="08-functions/solutions/7-filter.js">7. Фильтрация (filter)</a>
+<a href="08-functions/solutions/8-reduce.js">8. Агрегация (reduce)</a>
+<a href="08-functions/solutions/9-signals.js">9. Сигналы</a>
+<a href="08-functions/solutions/10-recursion.js">10. Рекурсия</a>
+<a href="08-functions/solutions/11-iterative.js">11. Итеративный процесс</a>
+</article></details>
+<details><summary><b>09</b>Введение в ООП<span>11 упр.</span></summary><article>
+<a href="09-oop/solutions/1-encapsulation.js">1. Инкапсуляция</a>
+<a href="09-oop/solutions/2-this.js">2. Контекст (this)</a>
+<a href="09-oop/solutions/3-bind.js">3. Связывание (bind)</a>
+<a href="09-oop/solutions/4-arrow-functions.js">4. Особенности работы this со стрелочными функциями</a>
+<a href="09-oop/solutions/5-constructor.js">5. Конструктор</a>
+<a href="09-oop/solutions/6-prototype.js">6. Прототипы</a>
+<a href="09-oop/solutions/7-boxing.js">7. Упаковка и распаковка</a>
+<a href="09-oop/solutions/8-to-string.js">8. toString()</a>
+<a href="09-oop/solutions/9-class.js">9. Класс</a>
+<a href="09-oop/solutions/10-static.js">10. Статические свойства и методы</a>
+<a href="09-oop/solutions/11-exceptions.js">11. Исключения</a>
+</article></details>
+<details><summary><b>10</b>Асинхронный код<span>10 упр.</span></summary><article>
+<a href="10-async/solutions/1-asynchronous-code.js">1. Асинхронный код</a>
+<a href="10-async/solutions/2-asynchronous-return.js">2. Возврат в асинхронном коде</a>
+<a href="10-async/solutions/3-asynchronous-flow.js">3. Упорядочивание асинхронных операций</a>
+<a href="10-async/solutions/4-error-handling.js">4. Обработка ошибок</a>
+<a href="10-async/solutions/5-parallel-execution.js">5. Параллельное выполнение операций</a>
+<a href="10-async/solutions/6-timers.js">6. Таймеры</a>
+<a href="10-async/solutions/7-promises.js">7. Промисы (Promise)</a>
+<a href="10-async/solutions/8-promises-catch.js">8. Обработка ошибок в промисах</a>
+<a href="10-async/solutions/9-chain-of-promises.js">9. Цепочка промисов</a>
+<a href="10-async/solutions/10-async-await.js">10. Async/Await</a>
+</article></details>
+<footer>Зайцев Д. Д. · БИС221з <span>Летняя сессия 2024</span></footer></main></body></html>
